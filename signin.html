@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in or create account – Sunreel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&amp;display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+<header>
+ <nav class="navbar navbar-expand-lg navbar-dark sticky-top sr-nav" aria-label="Main">
+  <div class="container-xl">
+   <a class="navbar-brand sr-logo" href="index.html"><svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="7" fill="#f5b942"/><g stroke="#f5b942" stroke-width="2.4" stroke-linecap="round"><path d="M16 2v4M16 26v4M2 16h4M26 16h4M6 6l3 3M23 23l3 3M26 6l-3 3M9 23l-3 3"/></g></svg> Sunreel</a>
+   <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Open menu"><span class="navbar-toggler-icon"></span></button>
+   <div class="collapse navbar-collapse" id="nav">
+    <ul class="navbar-nav me-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="browse.html">Browse</a></li><li class="nav-item"><a class="nav-link" href="mylist.html">My List <span class="badge text-bg-warning" id="listCount">0</span></a></li><li class="nav-item"><a class="nav-link" href="about.html">About &amp; Help</a></li></ul>
+    <div id="authNav" class="d-flex align-items-center gap-2"><a class="btn btn-warning btn-sm" href="signin.html">Sign in</a></div>
+   </div>
+  </div>
+ </nav>
+</header>
+<main>
+<div class="container-xl"><section class="block" aria-labelledby="signH">
+ <div class="row"><div class="col-lg-6 col-xl-5">
+  <h1 id="signH" class="h2">Your Sunreel account</h1>
+  <div id="signedIn" class="d-none alert alert-success" role="status"></div>
+  <div id="authBox">
+  <div class="alert alert-info">Demonstration only. Accounts are stored in this browser, not on a server. Use a throwaway password, never one you use elsewhere.</div>
+  <ul class="nav nav-pills mb-3" role="tablist">
+   <li class="nav-item" role="presentation"><button class="nav-link active" id="tabIn" data-bs-toggle="pill" data-bs-target="#paneIn" type="button" role="tab" aria-controls="paneIn" aria-selected="true">Sign in</button></li>
+   <li class="nav-item" role="presentation"><button class="nav-link" id="tabUp" data-bs-toggle="pill" data-bs-target="#paneUp" type="button" role="tab" aria-controls="paneUp" aria-selected="false">Create account</button></li>
+  </ul>
+  <div class="tab-content">
+   <div class="tab-pane fade show active" id="paneIn" role="tabpanel" aria-labelledby="tabIn">
+    <form id="inForm" novalidate>
+     <div class="mb-3"><label class="form-label" for="inEmail">Email</label><input id="inEmail" type="email" class="form-control" required autocomplete="email"><div class="invalid-feedback">Enter the email you signed up with.</div></div>
+     <div class="mb-3"><label class="form-label" for="inPw">Password</label><input id="inPw" type="password" class="form-control" required autocomplete="current-password"><div class="invalid-feedback">Enter your password.</div></div>
+     <button class="btn btn-warning" type="submit">Sign in</button>
+    </form>
+    <div id="inMsg" class="mt-3" role="status"></div>
+   </div>
+   <div class="tab-pane fade" id="paneUp" role="tabpanel" aria-labelledby="tabUp">
+    <form id="upForm" novalidate>
+     <div class="mb-3"><label class="form-label" for="upName">Name</label><input id="upName" type="text" class="form-control" required minlength="2" autocomplete="name"><div class="invalid-feedback">Enter at least 2 characters.</div></div>
+     <div class="mb-3"><label class="form-label" for="upEmail">Email</label><input id="upEmail" type="email" class="form-control" required autocomplete="email"><div class="invalid-feedback" id="upEmailErr">Enter an email like name@example.com.</div></div>
+     <div class="mb-3"><label class="form-label" for="upPw">Password (8+ characters)</label><input id="upPw" type="password" class="form-control" required minlength="8" autocomplete="new-password"><div class="invalid-feedback">Use at least 8 characters.</div></div>
+     <div class="mb-3"><label class="form-label" for="upPw2">Confirm password</label><input id="upPw2" type="password" class="form-control" required autocomplete="new-password"><div class="invalid-feedback">Passwords do not match.</div></div>
+     <button class="btn btn-warning" type="submit">Create account</button>
+    </form>
+    <div id="upMsg" class="mt-3" role="status"></div>
+   </div>
+  </div>
+  </div>
+ </div></div>
+</section></div>
+</main>
+<footer class="sr-foot"><div class="container-xl">
+ <p class="mb-2"><a href="index.html">Home</a> · <a href="browse.html">Browse</a> · <a href="mylist.html">My List</a> · <a href="about.html">About &amp; Help</a> · <a href="signin.html">Sign in</a></p>
+ <p class="mb-1">© 2026 Sunreel, a Limkokwing University web design project.</p>
+ <p class="mb-0 small">Trailers for Prison Break, Banshee, Outlaws, Bad Education and The Transporter belong to their respective owners and are shown for study only. Other titles are original concepts.</p>
+</div></footer>
+<div class="modal fade" id="detail" tabindex="-1" aria-labelledby="dTitle" aria-hidden="true">
+ <div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content sr-modal">
+  <div class="modal-header border-0"><h2 class="modal-title fs-4" id="dTitle"></h2><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button></div>
+  <div class="modal-body pt-0">
+   <div id="dMedia" class="ratio ratio-16x9 mb-3"></div>
+   <p class="text-secondary mb-2" id="dMeta"></p>
+   <p id="dDesc"></p>
+   <button class="btn btn-warning" id="dAdd"></button>
+  </div>
+ </div></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/common.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
