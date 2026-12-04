@@ -1,0 +1,27 @@
+// Catalogue: an array of objects. Cards are rendered from this data by app.js.
+const CATALOGUE = [
+  {id:1,title:"Prison Break",type:"Series",genre:"Crime",year:2005,duration:"4 seasons",row:"trending",video:"assets/videos/prison-break.mp4",hue:200,
+   description:"An engineer gets himself jailed on purpose to free his brother from death row. Season 1 trailer."},
+  {id:2,title:"Banshee",type:"Series",genre:"Crime",year:2013,duration:"4 seasons",row:"trending",video:"assets/videos/banshee.mp4",hue:350,
+   description:"An ex-con steps into the identity of a small-town sheriff in Pennsylvania and runs into old enemies."},
+  {id:3,title:"Outlaws",type:"Series",genre:"Drama",year:2021,duration:"Showmax Original",row:"new",video:"assets/videos/outlaws.mp4",hue:30,
+   description:"A Showmax original about people living on the edge of the law. Teaser trailer."},
+  {id:4,title:"Bad Education",type:"Movie",genre:"Comedy",year:2020,duration:"1h 48m",row:"new",video:"assets/videos/bad-education.mp4",hue:150,
+   description:"A respected school superintendent and his deputy are caught in the largest public school theft in US history."},
+  {id:5,title:"The Transporter",type:"Movie",genre:"Action",year:2002,duration:"1h 32m",row:"trending",video:"assets/videos/the-transporter.mp4",hue:45,
+   description:"A driver for hire lives by three rules. A package that moves breaks all of them."},
+  {id:6,title:"Moshoeshoe Road",type:"Series",genre:"Drama",year:2026,duration:"6 episodes",row:"new",video:null,hue:20,
+   description:"Three families on one Maseru street, one long winter. Original concept."},
+  {id:7,title:"Thaba Bosiu Nights",type:"Movie",genre:"Action",year:2025,duration:"1h 55m",row:"new",video:null,hue:280,
+   description:"A courier races across the mountains to deliver one sealed envelope before dawn. Original concept."},
+  {id:8,title:"The Last Kombi",type:"Movie",genre:"Comedy",year:2024,duration:"1h 36m",row:"trending",video:null,hue:95,
+   description:"Four cousins, one broken-down minibus and a wedding six hours away. Original concept."},
+  {id:9,title:"Ledger",type:"Series",genre:"Crime",year:2025,duration:"8 episodes",row:"trending",video:null,hue:215,
+   description:"A junior auditor finds the numbers do not add up. Neither does her boss. Original concept."},
+  {id:10,title:"Sky Over Semonkong",type:"Documentary",genre:"Documentary",year:2023,duration:"52m",row:"new",video:null,hue:180,
+   description:"One year of weather, work and waterfall in the highlands. Original concept."},
+  {id:11,title:"Rewind Club",type:"Series",genre:"Comedy",year:2022,duration:"3 seasons",row:"trending",video:null,hue:320,
+   description:"A video-rental shop refuses to close. Its regulars refuse to leave. Original concept."},
+  {id:12,title:"Iron Hour",type:"Movie",genre:"Action",year:2026,duration:"2h 04m",row:"new",video:null,hue:5,
+   description:"A rescue crew has sixty minutes to reach a collapsed mine. Original concept."}
+];
